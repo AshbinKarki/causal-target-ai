@@ -227,6 +227,5 @@ Rare control conversions constrain heterogeneity estimates. The original experim
 - [Experiment report](reports/experimentation.md) · [Executive report](reports/executive_summary/report.md)
 - [Troubleshooting](docs/troubleshooting.md) · [Project status](PROJECT_STATUS.md)
 
-**Ashbin Karki** — Master's in Data Science and AI, specializing in Artificial Intelligence. This portfolio project was developed with AI-assisted implementation and validation; it is not a claim of employment or production impact at Criteo.
-
+**Ashbin Karki** — Master's in Data Science and AI, specializing in Artificial Intelligence.
 Dataset citation: Diemert, Betlei, Renaudin and Amini (2018), *A Large Scale Benchmark for Uplift Modeling*, AdKDD and TargetAd Workshop, KDD. Original code: [MIT](LICENSE). Data-derived artifacts: [CC BY-NC-SA 4.0](DATA_LICENSE.md).
